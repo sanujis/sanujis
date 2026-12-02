@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Sanuji Samarakoon</h1>
-<h3 align="center">Third-year Computer Science undergraduate specializing in Data Science & Engineering</h3>
+<h3 align="center">Final-year Computer Science undergraduate specializing in Data Science & Engineering</h3>
 
 - 🌱 I’m currently learning **Deep Learning, Generative AI**
 
